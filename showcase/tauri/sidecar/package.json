@@ -1,6 +1,7 @@
 {
   "name": "jarvis-sidekick",
   "description": "The Jarvis agent: a Node sidecar for the Jarvis desktop app (based on Roamies)",
+  "author": "Sumit <https://github.com/bmwm25320>",
   "private": true,
   "license": "AGPL-3.0-only",
   "repository": {

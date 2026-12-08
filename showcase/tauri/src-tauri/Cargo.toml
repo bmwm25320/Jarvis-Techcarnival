@@ -2,6 +2,7 @@
 name = "jarvis"
 version = "0.2.12"
 edition = "2021"
+authors = ["Sumit <https://github.com/bmwm25320>"]
 license = "AGPL-3.0-only"
 description = "Jarvis: an AI desktop companion (based on Roamies)"
 repository = "https://github.com/bmwm25320/Jarvis-Techcarnival"

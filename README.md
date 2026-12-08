@@ -14,7 +14,7 @@
 <img alt="License" src="https://img.shields.io/badge/license-AGPL--3.0-0969da?style=flat-square">
 </p>
 
-<p>⭐ Star it · <a href="https://www.skool.com/erictech">Join the community →</a></p>
+<p>⭐ Star it on GitHub · <a href="https://github.com/bmwm25320/Jarvis-Techcarnival">Jarvis TechCarnival Edition →</a></p>
 
 <p>🎤 DevFest Vancouver 2026 talk: <a href="slides/Gemini%20Live%20Agents.pdf"><strong>Gemini Live Agents slides (PDF)</strong></a> · <a href="slides/">deck folder</a></p>
 
@@ -135,13 +135,13 @@ Risky things start off. Defaults:
 
 ## Credits
 
-- Upstream: [EricTechPro/jarvis](https://github.com/EricTechPro/jarvis)
+- Creator & Maintainer: **Sumit** ([@bmwm25320](https://github.com/bmwm25320)) — Jarvis TechCarnival Edition
+- Upstream: [EricTechPro/jarvis](https://github.com/EricTechPro/jarvis) (modified by Eric Tech, 2026-11-22: renamed, second brain, updater off)
 - Based on [Roamies](https://github.com/KenKaiii/Roamies) by Ken Kai
 - Agent: Ken Kai's [gg-framework](https://github.com/KenKaiii/gg-framework)
-- Modified by Eric Tech, 2026-11-22: renamed, second brain, updater off
 - License: [AGPL-3.0](LICENSE). Share source if you ship changes
 - Other licenses: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 
 <sub>Art by Ken Kai. Not affiliated with Marvel, Disney or Valve. [Takedown request](https://github.com/bmwm25320/Jarvis-Techcarnival/issues)</sub>
 
-<p align="center"><sub>Made by Eric Tech</sub></p>
+<p align="center"><sub>Made & Maintained by Sumit (<a href="https://github.com/bmwm25320">@bmwm25320</a>)</sub></p>
