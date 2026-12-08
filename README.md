@@ -136,11 +136,7 @@ Risky things start off. Defaults:
 ## Credits
 
 - Creator & Maintainer: **Sumit** ([@bmwm25320](https://github.com/bmwm25320)) — Jarvis TechCarnival Edition
-- Upstream: [EricTechPro/jarvis](https://github.com/EricTechPro/jarvis) (modified by Eric Tech, 2026-11-22: renamed, second brain, updater off)
-- Based on [Roamies](https://github.com/KenKaiii/Roamies) by Ken Kai
-- Agent: Ken Kai's [gg-framework](https://github.com/KenKaiii/gg-framework)
-- License: [AGPL-3.0](LICENSE). Share source if you ship changes
-- Other licenses: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+
 
 <sub>Art by Ken Kai. Not affiliated with Marvel, Disney or Valve. [Takedown request](https://github.com/bmwm25320/Jarvis-Techcarnival/issues)</sub>
 
